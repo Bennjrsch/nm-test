@@ -14,13 +14,86 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ededed;
+    --foreground: #181818;
   }
+}
+
+.custom-calendar .react-calendar {
+  width: 100% !important;
+  border: none !important;
+  font-family: inherit !important;
+}
+
+/* Navigation Header (Month/Year) */
+.custom-calendar .react-calendar__navigation {
+  margin-bottom: 20px;
+  height: 50px;
+}
+
+.custom-calendar .react-calendar__navigation button {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e293b;
+  border-radius: 12px;
+}
+
+.custom-calendar .react-calendar__navigation button:hover {
+  background-color: #f1f5f9 !important;
+}
+
+/* Weekdays (Man, Tir, Ons...) */
+.custom-calendar .react-calendar__month-view__weekdays {
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-decoration: none !important;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+}
+
+.custom-calendar .react-calendar__tile {
+  padding: 20px 10px !important;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.custom-calendar .react-calendar__tile:hover {
+  background-color: #eff6ff !important;
+  color: #2563eb !important;
+}
+
+.custom-calendar .react-calendar__tile--now {
+  background: #f8fafc !important;
+  color: #2563eb !important;
+  text-decoration: underline;
+}
+
+.custom-calendar .react-calendar__tile--active {
+  background: #2563eb !important;
+  color: white !important;
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
+}
+
+.custom-calendar .react-calendar__tile--active:enabled:hover,
+.custom-calendar .react-calendar__tile--active:enabled:focus {
+  background: #1d4ed8 !important;
+}
+
+.custom-calendar .react-calendar__month-view__days {
+  gap: 4px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  color: #002657;
 }

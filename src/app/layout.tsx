@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
+
+import Footer from "@/components/Footer";
 import NavBar from "@/components/NavBar";
 import Script from "next/script";
 
@@ -12,7 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${geistSans.className} bg-white antialiased min-h-screen flex flex-col`}>
         <NavBar />
 
-        <main className="flex-grow">
+        <main className="flex-grow py-42">
           {children}
         </main>
         <Script
@@ -20,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           strategy="lazyOnload"
         />
 
+        <Footer />
       </body>
     </html>
   );
